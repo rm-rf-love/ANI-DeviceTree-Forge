@@ -1,7 +1,0 @@
-# Proprietary files for generic unknown (generic/unknown)
-# Auto-scanned & categorized by ANI-DeviceTree-Forge.
-# Review & trim AOSP-built or OEM bloat files before running ./extract-files.py!
-
-# No vendor_inventory.tsv entries were found in the dump.
-# Re-run ANI-DeviceTree-Forge with 'Vendor & ODM Proprietary Blob Scan' enabled,
-# or populate your vendor blobs here manually.
