@@ -1,0 +1,2 @@
+# Custom vendor SELinux file_contexts for generic/unknown
+# Reference stock SELinux contexts (if dumped) are saved under sepolicy/reference/.
